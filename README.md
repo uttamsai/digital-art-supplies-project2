@@ -6,7 +6,7 @@ A React storefront backed by Node.js, Express, and MongoDB Atlas. Customers can 
 
 - Uttam Sai Nalla — GitHub: uttamsai
 - Giang Nguyen
-- Filip Rerek
+- Filip Rerek - reras51
 
 ## Project structure
 
